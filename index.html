@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Byte Knight: Packet Loss</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="cabinet">
+      <section class="hud" aria-label="Estado del juego">
+        <div class="brand">BYTE//KNIGHT</div>
+        <div class="hud-item lives"><span>LINKS</span><b id="lives">♥♥♥</b></div>
+        <div class="hud-item score">SCORE: <b id="score">00000</b></div>
+        <div class="hud-item ssl">SSL <i><em id="sslBar"></em></i><b id="sslTime">OFF</b></div>
+        <button id="pauseButton" aria-label="Pausar juego">Ⅱ</button>
+      </section>
+
+      <section class="game-shell">
+        <canvas id="game" width="720" height="720" aria-label="Byte Knight: Packet Loss"></canvas>
+        <div class="scanlines"></div>
+        <div class="corner-label top">ROUTE: MAINFRAME-01</div>
+        <div class="corner-label bottom">↑ REACH THE SERVER ↑</div>
+        <div id="overlay" class="overlay">
+          <div class="modal">
+            <p class="eyebrow">SYSTEM READY // v.1986</p>
+            <h1>BYTE KNIGHT:<br><span>PACKET LOSS</span></h1>
+            <div class="hero-sprites"><span class="byte-icon">◆</span><span class="packet-line">·····▶</span><span class="server-icon">▥</span></div>
+            <p id="overlayText">CRUZA LA RED. EVITA EL MALWARE.<br>COLECTA SSL PARA CIFRAR TU BYTE.</p>
+            <button id="startButton">START TRANSMISSION</button>
+            <p class="controls">[ ↑ ↓ ← → ] MOVER &nbsp; · &nbsp; [ P ] PAUSA</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="legend">
+        <span><b class="key dot"></b> DATA DOT +10</span><span><b class="key ssl-key"></b> SSL = SHIELD</span><span><b class="key spike"></b> LAG = SLOW</span>
+      </section>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
